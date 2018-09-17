@@ -1,0 +1,48 @@
+
+===MolClass version 1.62 REST service===
+Here are few examples that return data in JSON format:
+
+*'''Return all datasets in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/dataset
+*'''Return all dataset 2 in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/dataset/2
+*'''Return all compounds in dataset 2 in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/dataset/2/compounds
+*'''Return compound ID 1 in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/1
+*'''Return compound with smiles NCCCNCCSP(=O)(O)O in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/NCCCNCCSP(=O)(O)O
+*'''Return structural fingerprint for NCCCNCCSP(=O)(O)O in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/NCCCNCCSP(=O)(O)O/structurefingerprint
+*'''Return property fingerprint for NCCCNCCSP(=O)(O)O or molecule id in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/8/propertyfingerprint
+*'''Return MolClass Model fingerprint for NCCCNCCSP(=O)(O)O or molecule id in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/10/modelfingerprint
+*'''Return compound with name Amifostine in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/Aspirin
+*'''Return compound with InChI-Key in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/JKOQGQFVAUAYPM-UHFFFAOYSA-N
+*'''Important note:''' replace '/' within InChI with '_' e.g. InChI=1S/C2H5NO3/c3-6-1-2(4)5/h1,3H2,(H,4,5)
+**'''Return compound with InChI-Key in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/InChI=1S_C2H5NO3_c3-6-1-2(4)5_h1,3H2,(H,4,5)
+*'''Return compound ID 6 with model predictions of activity:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/compound/6/models
+*'''Return all models in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass/api/model
+
+If you would like to link your compounds of interest to our html output you can use molecule_detail.php with the compound parameter:
+
+* http://sysbiolab.bio.ed.ac.uk/molclass/molecule_detail.php?compound=Aspirin
+* http://sysbiolab.bio.ed.ac.uk/molclass/molecule_detail.php?compound=NCCCNCCSP(=O)(O)O
+* '''Important note:''' replace '/' within InChI with '_' e.g. InChI=1S/C2H5NO3/c3-6-1-2(4)5/h1,3H2,(H,4,5)
+* http://sysbiolab.bio.ed.ac.uk/molclass/molecule_detail.php?compound=InChI=1S_C2H5NO3_c3-6-1-2(4)5_h1,3H2,(H,4,5)
+
+===MolClass version 1 REST service===
+Here are few examples that return data in JSON format:
+
+*'''Return all datasets in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/dataset
+*'''Return all dataset 2 in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/dataset/2
+*'''Return all compounds in dataset 2 in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/dataset/2/compounds
+*'''Return compound ID 1 in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/compound/1
+*'''Return compound with smiles NCCCNCCSP(=O)(O)O in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/compound/NCCCNCCSP(=O)(O)O
+*'''Return compound with name Amifostine in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/compound/Aspirin
+*'''Return compound with InChI-Key in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/compound/JKOQGQFVAUAYPM-UHFFFAOYSA-N
+*'''Important note:''' replace '/' within InChI with '_' e.g. InChI=1S/C2H5NO3/c3-6-1-2(4)5/h1,3H2,(H,4,5)
+**'''Return compound with InChI-Key in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/compound/InChI=1S_C2H5NO3_c3-6-1-2(4)5_h1,3H2,(H,4,5)
+*'''Return compound ID 6 with model predictions of activity:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/compound/6/models
+*'''Return all models in MolClass:''' http://sysbiolab.bio.ed.ac.uk/molclass_myed/api/model
+
+If you would like to link your compounds of interest to our html output you can use molecule_detail.php with the compound parameter:
+
+* http://sysbiolab.bio.ed.ac.uk/molclass_myed/molecule_detail.php?compound=Aspirin
+* http://sysbiolab.bio.ed.ac.uk/molclass_myed/molecule_detail.php?compound=NCCCNCCSP(=O)(O)O
+* '''Important note:''' replace '/' within InChI with '_' e.g. InChI=1S/C2H5NO3/c3-6-1-2(4)5/h1,3H2,(H,4,5)
+* http://sysbiolab.bio.ed.ac.uk/molclass_myed/molecule_detail.php?compound=InChI=1S_C2H5NO3_c3-6-1-2(4)5_h1,3H2,(H,4,5)
+
