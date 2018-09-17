@@ -1,4 +1,4 @@
-###Rapid Molecule Classification Based on Structure and Activity###
+'''Rapid Molecule Classification Based on Structure and Activity'''
 
 MolClass generates computational models from small molecule datasets using structural features identified in hit and non-hit molecules. In contrast to existing experimental resources like PubChem and Chembank, MolClass aims to present the user with a likelihood value for each molecule entry. This creates an activity fingerprint that currently includes models for Ames mutagenicity, blood brain barrier penetration, CaCo2 penetration (derived from ''Hou et al''.), stem cell neurosphere proliferation (derived from Diamandis ''et al''.), Autofluorescence Model (derived from ChemBank data), Flucanozole synergy predictive model (derived from Spitzer ''et al''.) and a toxcicity benchmark.
 
