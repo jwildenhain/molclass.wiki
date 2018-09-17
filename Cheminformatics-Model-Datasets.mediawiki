@@ -1,0 +1,386 @@
+Datasets available in MolClass 1.0. Please find the running version of MolClass 1.2 on the server: http://sysbiolab.bio.ed.ac.uk/molclass_myed/index.php
+== Model Datasets ==
+=== Batch ID 1 - Chemical genetics reveals a complex functional ground state of neural stem cells===
+The identification of self-renewing and multipotent neural stem cells (NSCs) in the mammalian brain holds promise for the treatment of neurological diseases and has yielded new insight into brain cancer. However, the complete repertoire of signaling pathways that governs the proliferation and self-renewal of NSCs, which we refer to as the 'ground state', remains largely uncharacterized. Although the candidate gene approach has uncovered vital pathways in NSC biology, so far only a few highly studied pathways have been investigated. Based on the intimate relationship between NSC self-renewal and neurosphere proliferation, we undertook a chemical genetic screen for inhibitors of neurosphere proliferation in order to probe the operational circuitry of the NSC. The screen recovered small molecules known to affect neurotransmission pathways previously thought to operate primarily in the mature central nervous system; these compounds also had potent inhibitory effects on cultures enriched for brain cancer stem cells. These results suggest that clinically approved neuromodulators may remodel the mature central nervous system and find application in the treatment of brain cancer.
+
+=== Batch ID 2 - ADME evaluation in drug discovery: Correlation of Caco-2 permeation with simple molecular properties===
+
+The correlations between Caco-2 permeability (logPapp) and molecular properties have been investigated. A training set of 77 structurally diverse organic molecules was used to construct significant QSAR models for Caco-2 cell permeation. Cellular permeation was found to depend primarily upon experimental distribution coefficient (logD) at pH = 7.4, high charged polar surface area (HCPSA), and radius of gyration (rgyr). Among these three descriptors, logD may have the largest impact on diffusion through Caco-2 cell because logD shows obvious linear correlation with logPapp (r=0.703) when logD is smaller than 2.0. High polar surface area will be unfavorable to achieve good Caco-2 permeability because higher polar surface area will introduce stronger H-bonding interactions between Caco-2 cells and drugs. The comparison among HCPSA, PSA (polar surface area), and TPSA (topological polar surface area) implies that high-charged atoms may be more important to the interactions between Caco-2 cell and drugs. Besides logD and HCPSA, rgyr is also closely connected with Caco-2 permeabilities. The molecules with larger rgyr are more difficult to cross Caco-2 monolayers than those with smaller rgyr. The descriptors included in the prediction models permit the interpretation in structural terms of the passive permeability process, evidencing the main role of lipholiphicity, H-bonding, and bulk properties. Besides these three molecular descriptors, the influence of other molecular descriptors was also investigated. From the calculated results, it can be found that introducing descriptors concerned with molecular flexibility can improve the linear correlation. The resulting model with four descriptors bears good statistical significance, n = 77, r = 0.82, q = 0.79, s = 0.45, F = 35.7. The actual predictive abilities of the QSAR model were validated through an external validation test set of 23 diverse compounds. The predictions for the tested compounds are as the same accuracy as the compounds of the training set and significantly better than those predicted by using the model reported. The good predictive ability suggests that the proposed model may be a good tool for fast screening of logPapp for compound libraries or large sets of new chemical entities via combinatorial chemistry synthesis.
+
+=== Batch ID 3 - Cross-species discovery of syncretic drug combinations that potentiate the antifungal fluconazole.===
+
+Resistance to widely used fungistatic drugs, particularly to the ergosterol biosynthesis inhibitor fluconazole, threatens millions of immunocompromised patients susceptible to invasive fungal infections. The dense network structure of synthetic lethal genetic interactions in yeast suggests that combinatorial network inhibition may afford increased drug efficacy and specificity. We carried out systematic screens with a bioactive library enriched for off-patent drugs to identify compounds that potentiate fluconazole action in pathogenic Candida and Cryptococcus strains and the model yeast Saccharomyces. Many compounds exhibited species- or genus-specific synergism, and often improved fluconazole from fungistatic to fungicidal activity. Mode of action studies revealed two classes of synergistic compound, which either perturbed membrane permeability or inhibited sphingolipid biosynthesis. Synergistic drug interactions were rationalized by global genetic interaction networks and, notably, higher order drug combinations further potentiated the activity of fluconazole. Synergistic combinations were active against fluconazole-resistant clinical isolates and an in vivo model of Cryptococcus infection. The systematic repurposing of approved drugs against a spectrum of pathogens thus identifies network vulnerabilities that may be exploited to increase the activity and repertoire of antifungal agents.
+
+=== Batch ID 4 - A predictive model for drug bioaccumulation and bioactivity in Caenorhabditis elegans.===
+The resistance of Caenorhabditis elegans to pharmacological perturbation limits its use as a screening tool for novel small bioactive molecules. One strategy to improve the hit rate of small-molecule screens is to preselect molecules that have an increased likelihood of reaching their target in the worm. To learn which structures evade the worm's defenses, we performed the first survey of the accumulation and metabolism of over 1,000 commercially available drug-like small molecules in the worm. We discovered that fewer than 10% of these molecules accumulate to concentrations greater than 50% of that present in the worm's environment. Using our dataset, we developed a structure-based accumulation model that identifies compounds with an increased likelihood of bioavailability and bioactivity, and we describe structural features that facilitate small-molecule accumulation in the worm. Preselecting molecules that are more likely to reach a target by first applying our model to the tens of millions of commercially available compounds will undoubtedly increase the success of future small-molecule screens with C. elegans.
+
+=== Batch ID 5 - Benchmark data set for in silico prediction of Ames mutagenicity.===
+
+Up to now, publicly available data sets to build and evaluate Ames mutagenicity prediction tools have been very limited in terms of size and chemical space covered. In this report we describe a new unique public Ames mutagenicity data set comprising about 6500 nonconfidential compounds (available as SMILES strings and SDF) together with their biological activity. Three commercial tools (DEREK, MultiCASE, and an off-the-shelf Bayesian machine learner in Pipeline Pilot) are compared with four noncommercial machine learning implementations (Support Vector Machines, Random Forests, k-Nearest Neighbors, and Gaussian Processes) on the new benchmark data set.
+
+=== Batch ID 6 - Derivation and validation of toxicophores for mutagenicity prediction.===
+
+Mutagenicity is one of the numerous adverse properties of a compound that hampers its potential to become a marketable drug. Toxic properties can often be related to chemical structure, more specifically, to particular substructures, which are generally identified as toxicophores. A number of toxicophores have already been identified in the literature. This study aims at increasing the current degree of reliability and accuracy of mutagenicity predictions by identifying novel toxicophores from the application of new criteria for toxicophore rule derivation and validation to a considerably sized mutagenicity dataset. For this purpose, a dataset of 4337 molecular structures with corresponding Ames test data (2401 mutagens and 1936 nonmutagens) was constructed. An initial substructure-search of this dataset showed that most mutagens were detected by applying only eight general toxicophores. From these eight, more specific toxicophores were derived and approved by employing chemical and mechanistic knowledge in combination with statistical criteria. A final set of 29 toxicophores containing new substructures was assembled that could classify the mutagenicity of the investigated dataset with a total classification error of 18%. Furthermore, mutagenicity predictions of an independent validation set of 535 compounds were performed with an error percentage of 15%. Since these error percentages approach the average interlaboratory reproducibility error of Ames tests, which is 15%, it was concluded that these toxicophores can be applied to risk assessment processes and can guide the design of chemical libraries for hit and lead optimization.
+
+=== Batch ID 7 - Effect of selection of molecular descriptors on the prediction of blood-brain barrier penetrating and nonpenetrating agents by statistical learning methods.===
+
+The ability or inability of a drug to penetrate into the brain is a key consideration in drug design. Drugs for treating central nervous system (CNS) disorders need to be able to penetrate the blood-brain barrier (BBB). BBB nonpenetration is desirable for non-CNS-targeting drugs to minimize potential CNS-related side effects. Computational methods have been employed for the prediction of BBB-penetrating (BBB+) and -nonpenetrating (BBB-) agents at impressive accuracies of 75-92% and 60-80%, respectively. However, the majority of these studies give a substantially lower BBB- accuracy, and thus overall accuracy, than the BBB+ accuracy. This work examined whether proper selection of molecular descriptors can improve both the BBB- and the overall accuracies of statistical learning methods. The methods tested include logistic regression, linear discriminate analysis, k nearest neighbor, C4.5 decision tree, probabilistic neural network, and support vector machine. Molecular descriptors were selected by using a feature selection method, recursive feature elimination (RFE). Results by using 415 BBB+ and BBB- agents show that RFE substantially improves both the BBB- and the overall accuracy for all of the methods studied. This suggests that statistical learning methods combined with proper feature selection is potentially useful for facilitating a more balanced and improved prediction of BBB+ and BBB- agents.
+
+=== Batch ID 8 - Genetic mapping of targets mediating differential chemical phenotypes in Plasmodium falciparum.===
+
+Studies of gene function and molecular mechanisms in Plasmodium falciparum are hampered by difficulties in characterizing and measuring phenotypic differences between individual parasites. We screened seven parasite lines for differences in responses to 1,279 bioactive chemicals. Hundreds of compounds were active in inhibiting parasite growth; 607 differential chemical phenotypes, defined as pairwise IC(50) differences of fivefold or more between parasite lines, were cataloged. We mapped major determinants for three differential chemical phenotypes between the parents of a genetic cross, and we identified target genes by fine mapping and testing the responses of parasites in which candidate genes were genetically replaced with mutant alleles. Differential sensitivity to dihydroergotamine methanesulfonate (1), a serotonin receptor antagonist, was mapped to a gene encoding the homolog of human P-glycoprotein (PfPgh-1). This study identifies new leads for antimalarial drugs and demonstrates the utility of a high-throughput chemical genomic strategy for studying malaria traits.
+
+=== Batch ID 9 - HSP90 PPI Inhibition: qHTS Assay for Disrupters of an Hsp90 Co-Chaperone Interaction.===
+
+Hsp90 (heat shock protein 90) is the essential molecular chaperone and it accounts for 1-2% of all cytosolic proteins and is critical for the activity of diverse cellular proteins that are involved in a variety of cellular processes, including development, cell cycle, and steroid hormone signaling. Its client proteins include signaling kinases such as IGF1R, Akt, v-Src, Raf-1; regulators of cell survival such as Bcr-Abl; and transcription factors such as mutated p53, estrogen and progesterone receptors. Hsp90 has emerged as an important target for cancer treatment due to its essential role in maintaining transformation and regulating the function of oncogenic signaling proteins.
+The in vivo function of Hsp90 is regulated by the binding and hydrolysis of ATP at its N-terminal. Geldanamycin binds to ATP site and inhibit Hsp90 function. Geldanamycin and its analogues are under clinical trials in cancer patients.
+Recent data indicate the C terminal domain of Hsp90 as an important regulator as the N terminus and may represent a second site for pharmacological intervention in chaperone function. This domain contains the binding site for tetratricopeptide repeat (TPR) domains on HOP (Hsp Organizing Protein). TPR is a structural motif used by a significant number of cochaperones by which the in vivo function of Hsp90 is regulated. TPR2A on HOP binds specifically to MEEVD motif of the C-terminal of Hsp90.
+A homogeneous AlphaScreen is developed to assess the interaction between TPR2A and MEEVD motif of the C-terminal of Hsp90 by using the isolated TPR2A domain and a synthesized 20mer Hsp90 C terminal peptide. AlphaScreen is two bead-based proximity-dependent chemical energy transfer luminescent assay platform. TPR2A-His-6 and biotinylated Hsp90 C terminal peptide will bring streptavidin donor beads and nickel chelate acceptor beads to a proximity range (less than 200 nm), and subsequently lead a chemical luminescent reaction upon exciting donor beads with 680 nm laser. Inhibition of TPR2A and MEEVD motif interaction by small molecules could attenuate or abolish this chemical luminescent reaction.
+Counter screening: Biotinylated-His-6 (PerkinElmer) can be utilized as a counter screen, as it serves as a linker to bring streptavidin beads and nickel chelate beads together. The counter screen can exclude alpha screen platform false positives due to small molecules being metal chelators, biotin analogues and imidazole analogues, or due to interfering with oxygen release from donor beads. Such an assay should be utilized to qualify any activity observed in this screen.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=595
+
+=== Batch ID 10 - Chembank Cell Cycle Inhibitor Screen: Screen for modulators of phosphonucleolin ===
+A complex structure, designated the chromosome periphery, surrounds each chromosome during mitosis. Although several proteins have been shown to localize to the chromosome periphery, their functions during mitosis remain unclear. Here, we used a combination of high-resolution microscopy and RNA-interference-mediated depletion to study the functions of nucleolin, a nucleolar protein localized at the chromosome periphery, in interphase and mitosis. During mitosis, nucleolin was localized in the peripheral region including the vicinity of the outer kinetochore of chromosomes. Staining with an antibody specific for nucleolin phosphorylated by CDC2 revealed that nucleolin was also associated with the spindle poles from prometaphase to anaphase. Nucleolin depletion resulted in disorganization of the nucleoli at interphase. Furthermore, nucleolin-depleted cells showed a prolonged cell cycle with misaligned chromosomes and defects in spindle organization. The misaligned chromosomes showed syntelic kinetochore-microtubule attachments with reduced centromere stretching. Taken together, our results indicate that nucleolin is required for nucleolus formation, and is also involved in chromosome congression and spindle formation.
+
+http://chembank.broadinstitute.org/assays/view-project.htm?id=1000423
+
+=== Batch ID 11 - BetaCellTransdifferentiation: To identify compounds that cause differentiation of Endocrine cell populations ===
+
+Type 1 diabetes is an autoimmune disease characterized by the loss of insulin-producing β-cells in pancreatic islets of Langerhans. Islet transplantation into the liver can effectively cure the disease (1), but is not an ideal treatment due to limited donor material and immunological complications. An alternative approach, not yet feasible, is to create new β-cells (2), either by stepwise differentiation of undifferentiated stem or stem-like cells (3), or by transdifferentiation (4), the heritable change of cell identity to an insulin-producing (β-like) cell. The latter approach could result in a replacement source for the deficient cell type directly from patient material (either in vivo or ex vivo). Increasing β-cell mass by small-molecule drug-induced transdifferentiation is a speculative but exciting approach to treating diabetes—one that is significantly different from currently available small-molecule drugs that increase insulin secretion in existing β-cells and are therefore ineffective in the later stages of type 1 diabetes, in which most β-cell mass has been lost. [...] In vivo conversion of α-cells to β-cells has recently been achieved in mature mouse α-cells by ectopic overexpression of Pax4 (8). 
+
+Because a single gene is sufficient to induce transdifferentiation of α-cells to β-cells, we sought to determine whether a small molecule could have the same effect. Possible readouts for induction of a β-cell state include insulin production and insulin secretion. We chose to target the production of insulin protein because we imagined that this would be more feasible to achieve in the course of a 3-d small-molecule treatment than insulin secretion. To that end, we developed a high-content, cell-based assay to detect insulin protein expression in the mouse α-cell line αTC1. Normal mouse α-cells are insulin negative, but have the ability to adopt a β-cell phenotype after extreme β-cell loss (9). Similarly, the α-cell line we used spontaneously reexpressed small but detectable levels of insulin, despite being a subclone selected for low insulin protein (10). During assay development and optimization, we could show, by spiking in β-cells and by antibody competition, that our assay was sensitive enough to reliably detect insulin levels in as few as 3% of cells, and at 15-fold lower levels than in β-cells (Fig. S1). 
+
+http://www.pnas.org/content/107/34/15099.full
+
+http://chembank.broadinstitute.org/assays/view-project.htm?id=1001644
+
+=== Batch ID 12 - ActinPolymerization: inhibit actin polymerization in PIP2-stimulated Xenopus egg extracts ===
+
+Cell morphology and motility are governed largely by complex signaling networks that ultimately engage the actin cytoskeleton.
+Understanding how individual circuits contribute to the process of forming cellular structures would be aided greatly by the availability of specific chemical inhibitors. We have used a novel chemical screen in Xenopus cell-free extracts to identify compounds that inhibit signaling pathways regulating actin polymerization.
+Here we report the results of a high-throughput screen for compounds that inhibit phosphatidylinositol 4,5-bisphosphate (PIP2)-induced actin assembly and the identification of the first compound, a cyclic peptide, known to block actin assembly by inhibiting an upstream signaling component. We identify the target of this compound as N-WASP, a protein that has been investigated for its role as a node interconnecting various actin signaling networks. We show that this compound prevents activation of the Arp2y3 complex by N-WASP by allosterically stabilizing the autoinhibited conformation of N-WASP.
+
+http://www.pnas.org/content/98/19/10624.full.pdf
+
+http://chembank.broadinstitute.org/assays/view-project.htm?id=1000359
+
+=== Batch ID 13 - Auto-fluorescence Prediction:  ===
+
+A subset of ChemBank molecules have been tested for auto-fluorescence. Those molecules are a source that can lead to false positives in high throughput screens as many assays use fluorescence readouts to distinguish activity. This batch dataset is derived from ChemBank data where 970 molecules are classified as auto-fluorescent and 30000 non-fluorescent have been randomly selected. Further those 30000 have been diversified using a Tanimoto distance matrix to select a final representation of 2000 molecules as non-fluorescent counterpart for the model dataset.
+
+=== Batch ID 14 - Thrombin Model:  ===
+
+Direct thrombin inhibitors (DTIs) are a class of medication that act as anticoagulants (delaying blood clotting) by directly inhibiting the enzyme thrombin. Some are in clinical use, while others are undergoing clinical development. Several members of the class are expected to replace heparin (and derivatives) and warfarin in various clinical scenarios. This dataset is derived from ChEMBL data collected for Thrombin (CHEMBL204). In total information for 9073 is available, 5036 molecules that are candidates based on a selection of 3791 active and 1295 inactive molecules.
+
+https://www.ebi.ac.uk/chembldb/target/inspect/CHEMBL204
+
+=== Batch ID 15 - Metabolite Likeness ===
+
+While the entirety of 'Chemical Space' is huge (and assumed to contain between 10(63) and 10(200) 'small molecules'), distinct subsets of this space can nonetheless be defined according to certain structural parameters. An example of such a subspace is the chemical space spanned by endogenous metabolites, defined as 'naturally occurring' products of an organisms' metabolism. We established which molecular descriptors and classifiers are capable of distinguishing metabolites from non-metabolites, by assigning a 'metabolite-likeness' score. This knowledge can now be used in the development of new drugs that need to resemble metabolites, and in our work particularly for assessing the metabolite-likeness of candidate molecules during metabolite identification in the metabolomics field.
+
+http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0028966
+
+=== Batch ID 16 - Compound aggregation ===
+
+Many small molecules, including bioactive molecules and approved drugs, spontaneously form colloidal aggregates in aqueous solution at micromolar concentrations. Though it is widely accepted that aggregation leads to artifacts in screens for ligands of soluble proteins, the effects of colloid formation in cell-based assays have not been studied. This model will 
+provice a probability to what likelihood aggregation can be expected for a molecule.
+
+http://www.ncbi.nlm.nih.gov/pubmed/22625864
+
+=== Batch ID 17 - Liver Toxicity ===
+
+''Cheminformatics analysis of assertions mined from literature that describe drug-induced liver injury in different species.''
+
+Drug-induced liver injury is one of the main causes of drug attrition. The ability to predict the liver effects of drug candidates from their chemical structures is critical to help guide experimental drug discovery projects toward safer medicines. In this study, we have compiled a data set of 951 compounds reported to produce a wide range of effects in the liver in different species, comprising humans, rodents, and nonrodents. The liver effects for this data set were obtained as assertional metadata, generated from MEDLINE abstracts using a unique combination of lexical and linguistic methods and ontological rules. We have analyzed this data set using conventional cheminformatics approaches and addressed several questions pertaining to cross-species concordance of liver effects, chemical determinants of liver effects in humans, and the prediction of whether a given compound is likely to cause a liver effect in humans.
+
+http://www.ncbi.nlm.nih.gov/pubmed/20014752
+
+=== Batch ID 18 - Anti-fungal drug pump selectivity ===
+
+The transcription regulators, PDR1, PDR3, PDR7, and PDR9 control the expression of the gene PDR5, encoding a membrane protein of the ATP-binding-cassette superfamily and functioning as a drug extrusion pump. Next to PDR5, several other target genes, encoding membrane pumps of the ABC type, such as SNQ2, STE6, PDR10, PDR11, YOR1, but also other membrane-associated (such as GAS1, D4405) or soluble proteins (such as G3PD), involved or not in multidrug resistance, are found to be controlled by PDR1. On another side, the PDR3 regulator participates with its homolog PDR1 to co- and auto-regulation circuits of yeast multidrug resistance.
+This experimental prediction model classifies molecules that would show bioactivity that in a PDR1/PDR3 delete compared to a wt strain.  
+
+http://www.ncbi.nlm.nih.gov/pubmed/7629054
+
+=== Batch ID 19 - Mitochondrial Fusion ===
+
+''Screening for compounds that inhibit mitochondrial fusion using a yeast model system as a primary screening tool''
+
+Mitochondria are essential, double-membraned organelles that perform a myriad of tasks within cells. Unlike their bacterial ancestors, they are not discrete entities; rather isolated organelles are transient and are constantly in communication via fusion to form both localized and widespread mitochondrial syncytia within cells. Mitochondrial fission antagonizes fusion and together these events function to create a compartment that is connected and thus functional, yet able to be distributed to distant cellular destinations via transport on actin or microtubule networks. Using a genetic approach in S. cerevisiae, we have identified proteins that are required for mitochondrial fission and fusion (Hoppins et al, 2007). 
+
+Remarkably, the key proteins among these are three dynamin-related proteins (DRPs), which are large self-assembling GTPases that regulate membrane dynamics in a variety of cellular processes. Orthologs of these DRPs exist in mammalian cells, indicating the remarkable conservation of these processes. Indeed, our work in yeast has helped to form the foundation for studies showing that the human mitochondrial fission and fusion orthologs play important and intimate roles in apoptosis (Hoppins et al, 2007). Mutations in the human mitochondrial fusion DRPs result in the neurodegenerative diseases, Charcot-Marie Tooth and dominant optic atrophy, underscoring the physiological importance of mitochondrial dynamics in humans (Hoppins et al, 2007)
+
+https://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=1362#aDescription
+
+http://www.google.com/patents/US8450333
+
+
+*** '''Note models below are only available on the MolClass version 1 website''' ***
+
+=== Batch ID 25 - Antifungal C. neoformans: ===
+
+Preselection of compounds that are more likely to induce a phenotype can increase the efficiency and reduce the costs for model organism screening. To identify such molecules, we screened ~81,000 compounds in Saccharomyces cerevisiae and identified ~7500 that inhibit cell growth. Screening these growth-inhibitory molecules across a diverse panel of model organisms resulted in an increased phenotypic hit-rate. These data were used to build a model to predict compounds that inhibit yeast growth.
+
+This file contains all of the compounds that were screened C. neoformans. Compounds that were scored as active in C. neoformans were marked with the property active set to 1. Inactive compounds have the same property set to 0. In total 804 compounds were screened and 373 were active 
+
+http://chemogenomics.med.utoronto.ca/supplemental/bioactive/datasets.php
+
+=== Batch ID 26 - C.albicans screen:  ===
+
+This file contains all of the compounds that were screened C. albicans. Compounds that were scored as active in C. albicans were marked with the property active set to 1. Inactive compounds have the same property set to 0. In total 835 compounds were screened and 130 were active .
+
+http://chemogenomics.med.utoronto.ca/supplemental/bioactive/datasets.php
+
+=== Batch ID 27 - B. subtilis growth essay:  ===
+
+This file contains all of the compounds that were screened B. subtilis. Compounds that were scored as active in B. subtilis were marked with the property active set to 1. Inactive compounds have the same property set to 0. In total 4,255 compounds were screened and 1,697 were active 
+
+http://chemogenomics.med.utoronto.ca/supplemental/bioactive/datasets.php
+
+=== Batch ID 28 - C.elegans growth phenotype===
+This file contains all of the compounds that were screened in a C. elegans phenotype assay. Compounds that caused a gross phenotype were scored as active in C. elegans were marked with the property active set to 1. Inactive compounds have the same property set to 0. In total 5,899 compounds were screened and 809 were active.
+
+http://chemogenomics.med.utoronto.ca/supplemental/bioactive/datasets.php
+
+=== Batch ID 30 - E3 response to MDM2: E3 Ligase dose-response_384. ===
+
+The E3 ligases are involved in regulating other proteins by covalent ligation to the 76 amino acid protein ubiquitin. This post-translational modification can result in altered conformation, altered activity, or degradation of the substrate protein. Thus, E3 ligases are effectors of a major means of post-translational modification of proteins in many species, including mammals. The dipeptide boronic acid bortezomib is a potent proteasome inhibitor, has selective anticancer activity in tumor cells and in mice and was recently approved for clinical use in multiple myeloma. MDM2 E3 ligase is involved in numerous types of human cancer. Selective E3 ligase inhibitors would be preferable as they would be more selective and less toxic.
+
+Inhibitors of the MDM2-UBCH5 interaction should disrupt the E3 ligase activity of MDM2 and therefore its oncogenic activity. Such inhibitors could be developed into novel therapeutic agents for sarcomas involving MDM2 overexpression or amplification, irrespective of their p53 status. Patients with sarcomas are likely to benefit from this approach because of their high frequency of MDM2 protein overexpression and MDM2 gene amplification.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=1394
+
+=== Batch ID 31 - yeast rad52 mutant screen: NCI Yeast Anticancer Drug Screen. Data for the rad52 strain. ===
+
+Growth inhibition of yeast strains with defined genetic alterations is measured as a screen for potential anti-cancer activity. Selected strains with alterations in DNA damage repair or cell cycle control were exposed to compounds and growth inhibition was measured relative to vehicle treated controls. The strain used in this assay is rad52 
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=147
+
+=== Batch ID 32 - Sumolation Inhibitor: uHTS HTRF interference counterscreen assay for validation of inhibitors of SUMOylation. ===
+
+Protein modification by the SUMO (Small Ubiquitin-like MOdifier) family of proteins is an important post-translational modification that plays an essential role in many functions including gene transcription, cell cycle progression, DNA repair, viral infection, and the development of neurodegenerative diseases (1, 2). Recent proteomic studies have found that approximately 10% of the proteins encoded by the yeast genome are substrates for SUMO modification (3-5). The mechanism of how SUMOylation is involved in these cellular functions remains largely unclear. The inhibitors of SUMOylation would be useful to probe the roles of SUMOylation in cellular regulation, including DNA repair pathways, cancer growth and tumor cell sensitivity to DNA damaging chemotherapeutic drugs and radiation. Such inhibitors may also lead to the development of new therapeutics.
+
+SUMO E1: a dimer consisting of SAE1/SAE2 proteins that are encoded by Aos1-Uba2 genes respectively. SUMO is covalently attached to target proteins through a concerted process that is catalyzed by three enzymes, known generally as the activation enzyme (E1), conjugation enzyme (E2), and ligase (E3) (6-11).
+
+This biochemical assay employs a HTRF readout based on the coupled E1-E2 enzymes ability to link SUMO to the RanGap1 protein, which does not require an E3 for SUMOylation. The purpose of this secondary assay is to filter out compounds that spectrally interfere with the HTRF readout. In comparison to the primary uHTS screening assay (AID 2006), test compounds are being added after the completion of the enzyme reactions, thus delineating compounds that affect the detection step vs. true inhibitors of SUMOylation.
+
+'''References:'''
+
+# Johnson, E. S., Protein modification by sumo. Annu Rev Biochem 2004, 73, 355-82.
+# Seeler, J.-S.; Dejean, A., Nuclear and unclear functions of SUMO. Nature Reviews Molecular Cell Biology 2003, 4, 690 - 699.
+# Panse, V. G.; Hardeland, U.; Werner, T.; Kuster, B.; Hurt, E., A proteome-wide approach identifies sumoylated substrate proteins in yeast. J Biol Chem 2004, 279, (40), 41346-51.
+# Hannich, J. T.; Lewis, A.; Kroetz, M. B.; Li, S. J.; Heide, H.; Emili, A.; Hochstrasser, M., Defining the SUMO-modified proteome by multiple approaches in Saccharomyces cerevisiae. J Biol Chem 2005, 280, (6), 4102-10.
+# Denison, C.; Rudner, A. D.; Gerber, S. A.; Bakalarski, C. E.; Moazed, D.; Gygi, S. P., A proteomic strategy for gaining insights into protein sumoylation in yeast. Mol Cell Proteomics 2005, 4, (3), 246-54.
+# Varshavsky, A., The ubiquitin system. Trends Biochem Sci 1997, 22, (10), 383-7.
+# Hershko, A., Roles of ubiquitin-mediated proteolysis in cell cycle control. Curr. Opin. Cell. Biol. 1997, 6, 788-99.
+# Tatham, M. H.; Kim, S.; Yu, B.; Jaffray, E.; Song, J.; Zheng, J.; Rodriguez, M. S.; Hay, R. T.; Chen, Y., Role of an N-terminal site of Ubc9 in SUMO-1, -2, and -3 binding and conjugation. Biochemistry 2003, 42, (33), 9959-69
+# Rouleau, N.; Wang, J.; Karras, L.; Andrews, E.; Bielefeld-Sevigny, M.; Chen, Y., Highly sensitive assays for SUMOylation and small ubiquitin-like modifier-dependent protein-protein interactions. Anal Biochem 2007.
+# Liu, Q.; Shen, B.; Chen, D. J.; Chen, Y., Backbone resonance assignments of human UBC9. J Biomol NMR 1999, 13, (1), 89-90.
+# Wang, J.; Hu, W.; Cai, S.; Lee, B.; Song, J.; Chen, Y., The intrinsic affinity between E2 and the Cys domain of E1 in ubiquitin-like modifications. Mol Cell 2007, 27, (2), 228-37.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=2069&loc=ea_ras
+
+=== Batch ID 33 - yeast wildtype: NCI Yeast Anticancer Drug Screen. Data for the wt2 strain.===
+Growth inhibition of yeast strains with defined genetic alterations is measured as a screen for potential anti-cancer activity. Selected strains with alterations in DNA damage repair or cell cycle control were exposed to compounds and growth inhibition was measured relative to vehicle treated controls. The strain used in this assay is wt2 
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=169
+
+=== Batch ID 35 - Chlamydomonas Gravitaxis Assay Cilia Inhibition ===
+
+Chlamydomonas reinhardtii Algae Gravitaxis Assay to measure the difference in the absorbance between the small compact plug of WT swimming algae versus the MUT algae lacking cilia..
+
+Cilia are motile and sensory organelles found on almost all cell types in the human body. Several important signaling receptors are localized in cilia, including Somatostatin, PDGF and angiopoeitin receptors, polycystin mechanosensors, and the hedgehog signaling proteins Smo and Gli. Cilia therefore act like antennae through which the cell senses its surrounding environment. Cilia also play key roles in development, directing left/right symmetry breaking, neuronal cell migration, and hedgehog signaling. Given these multiple roles in development and physiology, it is not surprising that defects in cilia cause a range of important human diseases. Examples include polycystic kidney disease, hydrocephalus, situs inversus, chronic sinusitis, nephronophthisis, cone-rod dystrophy, polydactyly, and Bardet-Biedl syndromic obesity. Although the importance of cilia is now well-established, the mechanisms by which they assemble and function in various contexts remains unclear. Our understanding of cilia function has, to this point, been attained entirely through genetics. Unfortunately genetic mutations do not allow precise temporal control of cilia function or assembly, instead resulting in constitutive defects. A small molecule inhibitor of cilia function or assembly would allow a whole range of new and innovative studies of ciliary biology. A large community of cilia researchers has now been established, who could immediately exploit such an inhibitor, if one can be found. The need is clear, the questions are of critical importance, and all that remains is to develop an assay by which a small molecule inhibitor of cilia can be identified.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=463189
+
+=== Batch ID 36 - Estrogen Receptor Binding: Estrogen Receptor (beta) binding: Primary Screen. ===
+
+The physiological effects of estrogen are diverse and numerous, with roles in growth, development and homeostasis of numerous tissues. Roles for estrogen in mammalian female reproductive development are among the best defined, but estrogen also plays a part in regulation of skeletal cancer, (cardio)vascular function, the central nervous system as well as in the immune system. Stimulation with estrogen induces many signaling pathways, leading to an array of cellular responses including adhesion, migration, survival, proliferation and angiogenesis in both normal and neoplastic tissues [Edwards et al., 2005].
+
+Effects of estrogen are mediated by cellular receptors including ERalpha and ERbeta; members of the steroid receptor family of the nuclear receptor superfamily. These receptors act as transcription factors to regulate the expression of estrogen responsive genes in response to estrogen exposure, as well as mediating rapid signaling responses to estrogen [Lange et al., 2007]. In addition to the classical estrogen receptors, GPR30, a GPCR, has been shown to bind estrogen and mediate rapid signaling events in an expression-dependent manner following estrogen stimulation via the MAPK and PI3K pathways [Filardo et al, 2000; Ahola et al., 2002].
+
+To identify small molecules that compete for binding with estrogen on ERbeta, a competitive binding approach using whole cells was employed to screen a small library of compounds selected by virtual screening and derived from the MLSMR as well as other in-house chemical libraries. This assay measures the ability of small molecules with unknown ERbeta binding affinity to compete with an Alexa633-conjugated estrogen derivative for binding to ERbeta in permeabilized whole cells expressing ERbeta-GFP [Revankar et al., 2005]. Assessment of the agonist or antagonist characteristics of molecules that bind ERbeta will be assessed using various secondary assays.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=1210
+
+=== Batch ID 37 - AID1362 Mitochondrial Fusion: Chemical Genetic Screen to Identify Inhibitors of Mitochondrial Fusion ===
+
+Mitochondria are essential, double-membraned organelles that perform a myriad of tasks within cells. Unlike their bacterial ancestors, they are not discrete entities; rather isolated organelles are transient and are constantly in communication via fusion to form both localized and widespread mitochondrial syncytia within cells. Mitochondrial fission antagonizes fusion and together these events function to create a compartment that is connected and thus functional, yet able to be distributed to distant cellular destinations via transport on actin or microtubule networks. Using a genetic approach in S. cerevisiae, we have identified proteins that are required for mitochondrial fission and fusion (Hoppins et al, 2007). 
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=1362
+
+=== Batch ID 38 - AID449739 Calcium Channel Cav3 Inhibition ===
+T-type Ca2+ channels are also called low voltage-activated channels because they open at voltages near the resting membrane potential of most cells. In many types of neurons, Ca2+ influx through T-type channels triggers low-threshold spikes, which in turn trigger a burst of action potentials mediated by Na+ channels (1). Burst firing is thought to play an important role in the synchronized activity of the thalamus observed in absence epilepsy, and also in a wider range of neurological disorders characterized by thalamocortical dysrhythmia (2). Prominent T-currents are also observed in dorsal root ganglion neurons, with subsets of nociceptors expressing more T-current than high voltage-activated Ca2+ currents (3). Considerable evidence supports the notion that a T-channel antagonist would be a useful drug for the treatment of pain and epilepsy (4).
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=449739
+
+=== Batch ID 39 - Inhibitors of Cancer Stem Cells: Luminescence Cell-Based Primary HTS to Identify Inhibitors of Cancer Stem Cells.===
+
+The objective of the experiments in this proposal is to identify compounds that can selectively kill breast cancer stem cells (CSCs). The HMLE cell line suppressing E-Cadherin expression (HMLE_sh_ECad) is a stable cell line that has been induced into epithelial-to-mesenchymal transdifferentiation (EMT). This cell line was used to represent a uniform population of CSCs. Two thousand HMLE_sh_ECAD were plated in 50 uL of media in each well and cells were allowed to adhere overnight. The next day, 100 nL compound were added to the wells and incubated ~72 hours. Cell viability was measured using CellTiter-Glo and luminescence was quantitated using an EnVision reader.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=2717
+
+=== Batch ID 40 - AID485275 Antifungal Efflux Pump Inhibitors===
+Fungal infections, exemplified by oral and invasive candidiasis, cause considerable morbidity and mortality in the immunocompromised. Treatment of patients with fungal infections is severely hampered by the development of antifungal drug resistance [Cannon, et al 2009]. The goal of this project is to address this health need by discovering novel chemical compounds that reverse antifungal drug resistance by inhibiting the drug efflux pump molecules in the fungal cell membrane, overexpression of which is the major cause of resistance in clinical isolates of most Candida species [Niimi, et al. 2004].
+
+Utilizing a a panel of yeast strains expressing efflux pumps from the following clinically relevant fungi: Candida albicans, Candida glabrata, and Candida krusei [Lamping and Cannon, 2010], this approach analyzes three 'sentinel' strains in a phenotypic HTS which measures efflux of the fluorescent pump substrate Nile Red. Follow-up analysis on confirmed HTS hits will be conducted in single-plex assays using each strain individually to identify the target detected in the primary HTS.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=485275
+
+=== Batch ID 41 - AID1385 RAD51 hom.rec.inh.: A screen for modulators of human Rad51, a key DNA repair protein===
+Ionizing radiation (IR) and inter-strand cross-linking agents (ICL) induce DNA double-stranded breaks (DSB). DSB are the most harmful type of DNA damage, which cause genome instability, cancer, genetic diseases, and premature aging. The system of homologous recombination (HR) is responsible for repair of DSB repair in all organisms including humans. Therefore, HR acts primarily as a tumor suppressor. However, HR may also protect cancer cells against IR and ICL that are commonly used in anti-cancer therapy. In addition, HR is required for cell proliferation, the function of which is essential for tumorigenesis. Consequently, we propose to specifically inhibit HR during anti-cancer therapy by targeting hRad51, a key HR protein. hRad 51 has a unique activity: it promotes a search for homologous DNA sequences and DNA strand exchange between homologous DNA molecules, a basic step of HR. However, the mechanism of DNA strand exchange remains unknown. Specific inhibitors and stimulators of proteins are especially useful in determining the mechanism of enzymatic reactions.
+Our goal is to identify specific modulators (inhibitors and stimulators), which can be used as chemical probes for analysis of the hRad51 mechanism and for development of novel anti-cancer therapies.
+
+DNA strand exchange of hRad51 with fluorescently-labeled DNA substrates. To measure the hRad51 protein DNA strand exchange activity, a fluorimetric assay based on FRET was developed. In this assay, dsDNA substrate was prepared by annealing two complementary ssDNA oligonucleotides (47-mers): one containing fluorescein, a donor fluorophore with the excitation maximum at 490 nm and the emission maximum at 521 nm, at the 5'-end, and another containing black hole quencher 1 (BHQ1), a nonfluorescent acceptor, at the 3'-end. Since direct transfer of energy decreases with the sixth power of the distance between the fluorophores, the annealing of two complementary oligonucleotides increased direct energy transfer from donor to acceptor and thereby quenched the photon emission from the donor fluorescein group. The expected result of DNA strand exchange was an increase in fluorescence because displacement of the fluorescein carrying ssDNA strand from the duplex containing the quencher results in separation of the fluorescein and quencher groups. DNA strand exchange was initiated by addition of the dsDNA substrate to the hRad51 nucleoprotein filament that was formed on the non-fluorescent ssDNA identical in sequence to the fluorescein-labeled oligonucleotide. Inhibitors would be picked up as compounds that inhibit this fluorescence. 
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=1385
+
+=== Batch ID 42 - Differential Scanning Fluorimetry (Thermal Shift) Binding Assay for validation of Inhibitors of Scp-1 phosphatase.===
+
+Human Scp phosphatases are regulators involved in neuronal gene silencing. This family of phosphatases exhibits specificity for phosphoryl-Ser5 in the heptad repeats of the C-terminal domain of RNA polymerase II (RNA Pol II) and thus inhibit initiation of transcription [1, 2]. Scps strongly associate with the REST/NRSF neuronal silencing complex that functions to inhibit transcription of neuronal genes in neuronal stem cells and in nonneuronal tissues [1]. Inhibition of Scps by dominant negative forms of the enzyme or by premature expression of the nervous system-specific microRNA miR-124, results in differentiation of neuronal stem cells into mature neurons [1, 3]. Thus small molecule inhibitors of Scps will be valuable reagents to facilitate study and understanding of nervous system development.
+
+The goal of this differential scanning fluorimetric (aka Thermal Shift) assay is to eliminate promiscuous hits in "HTS Colorimetric assay for identification of inhibitors of Scp-1" (AID 493091), that inhibit by denaturing the protein nonspecifically. The delta Tm of the protein in the presence of the test compounds is determined to flag the compounds that reduce the Tm of the protein.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=540329
+
+=== Batch ID 44 - AID686 Zebrafish Metabolism Inhibition===
+
+The zebrafish processes lipids through its digestive system in a similar way to mammals. Thus it is a useful model organism that provides for in vivo measurement of lipid absorption and processing in a vertebrate organism. Zebrafish larvae are transparent, allowing for observation of lipid metabolism in the whole organism using fluorescent lipid substrates. Zebrafish therefore provide a screening platform to identify compounds that interfere with lipid metabolism and lower the high levels of cholesterol and triglycerides implicated as a major contributor to heart disease in humans.
+
+The screen reported here was designed to identify compounds that inhibit the cleavage of PED6, a quenched fluorescent lipid substrate for phospholipase A2 [PubMed ID 11359013--Farber SA, Pack M, H0 S-Y, et al., Science, 292, 1385-1388 (2001)]. Zebrafish larvae were fed PED6, which is swallowed, emulsified in the lumen of the intestine, and cleaved by phospholipases. Cleavage of PED6 releases fluorescent fatty acids that are absorbed through the intestinal epithelium, transported to the liver, incorporated into bile, and concentrated in the gall bladder. Fluorescence is observed in the gall bladder and also in the intestine following secretion of fluorescent bile.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=686
+
+=== Batch ID 45 - AID504437 CHOP DNA damage screen1===
+Many genetic and environmental diseases result from defective protein folding within the secretory pathway so that aberrantly folded proteins are recognized by the cellular surveillance system and retained within the endoplasmic reticulum (ER). Under conditions of malfolded protein accumulation, the cell activates the Unfolded Protein Response (UPR) to clear the malfolded proteins, and if unsuccessful, initiates a cell death response. Preliminary studies have shown that CHOP is a crucial factor in the apoptotic arm of the UPR; XBP1 activates genes encoding ER protein chaperones and thereby mediates the adaptive UPR response to increase clearance of malfolded proteins. Inhibition of CHOP is hypothesized to enhance survival by preventing UPR programmed cell death. There are currently no known small molecule CHOP inhibitors either for laboratory or clinical use.
+
+To identify small molecule inhibitors of the UPR pathway, mediated by CHOP, a cell-based luciferase reporter assay using stably transfected CHO-K1 cells with luciferase driven by the CHOP promoter has been developed. The assay have been optimized and validated in 384-well format and used to screen for inhibitors of tunicamycin-induced CHOP in HTS. These identified compounds will have potential therapeutic application to diverse disease states ranging from diabetes, Alzheimer's disease, and Parkinson's disease, to hemophilia, lysosomal storage diseases, and alpha-1 antitrypsin deficiency.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=504437
+
+=== Batch ID 46 - AID504322 CHOP DNA damage inducing transcript 3===
+
+To identify small molecule inhibitors of the UPR pathway, mediated by CHOP, a cell-based luciferase reporter assay using stably transfected CHO-K1 cells with luciferase driven by the CHOP promoter has been developed. The assay have been optimized and validated in 384-well format and used to screen for inhibitors of tunicamycin-induced CHOP in HTS. These identified compounds will have potential therapeutic application to diverse disease states ranging from diabetes, Alzheimer's disease, and Parkinson's disease, to hemophilia, lysosomal storage diseases, and alpha-1 antitrypsin deficiency.
+
+This is a dose-response test for the positives from HTS for small molecule inhibitors of CHOP to regulate the unfolded protein response to ER stress (AID: 2732)
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=504322
+
+=== Batch ID 47 - AID493170 Ubiquitin USP2a Inhibition: Ub-rhodamine 110 based assay for inhibitors Ubiquitin-specific Protease USP2a.===
+
+Homeostasis of cellular proteins is maintained through a combination of synthesis and degradation. The pathway that accounts for the majority of protein degradation is the ubiquitin-proteasomal pathway. Ubiquitin (Ub) is highly conserved in all cells and the generation of a multi-Ub chain typically targets proteins for degradation by the proteasome. However, ubiquitination is highly reversible and dynamic. Deubiquitination, the reverse process, is catalyzed through the action of enzymes referred to as isopeptidases or deubiquitinating enzymes (DUBs) [1, 2]. This group of enzymes is collectively responsible for maintaining adequate pools of free ubiquitin and regulating the ubiquitination status of cellular proteins. The class of DUBs referred to as the ubiquitin-specific proteases (USP) family functions endoproteolytically to cleave Ub chains from a wide range of protein substrates. USP2a deubiquitinates fatty acid synthase (FASN) which has recently been identified as an emerging oncology target. To identify inhibitors of USP2a a cell-free assay was employed.
+
+This assay measures cleavage of a profluorescent substrate (Ub-Rhodamine 110; Boston Biochem Cat#: U-555) by USP2a. The assay gives a fluorescent read-out at excitation/emission wavelengths of 485/531. The USP2a enzyme was provided by Progenra, Inc. licensed for sale by LifeSensors, Inc. 
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=493170
+
+=== Batch ID 49 - RGS4 Regulator G-protein Inhibition: Validation assay for identification of compounds that inhibit the regulator of G-protein signaling 4 (RGS4).===
+
+Signal transduction pathways mediated by G protein-coupled receptors (GPCRs) are major therapeutic targets with many known pharmacologic modulators. The regulators of G protein signaling (RGS proteins) are a key family of modulators and scaffolds for GPCRs which have been identified by many authors as appealing drug targets [1-5]. RGS proteins bind to activated G proteins and strongly inhibit their signals by catalyzing the hydrolysis of bound GTP [6-7]. Consistent with this mode of action, genetic deletion of RGS greatly enhances receptor signaling [8-10]. Furthermore, RGS proteins display isoform-specific tissue distribution [11-14] and their expression is altered in pathophysiological states including Parkinson's disease [15], neuropathic pain [16-17], schizophrenia, hypertension, and congestive heart failure [18]. An activator of RGS action would be expected to suppress the function of GPCR agonists such as vasoactivators, inflammatory mediators, endogenous neurotransmitters, or catecholamines such as L-DOPA. It has recently been established that loss of function of RGS2 causes hypertensive symptoms in mice [19] and may contribute to vasoactive disorders in humans as well [20-22]. Also, reduced expression of RGS4 has been correlated with schizophrenia [23-24]. Consequently, compounds that could either enhance the function of RGS proteins or could increase their expression might be of therapeutic benefit. The identification of selective modulators of RGS proteins would also greatly facilitate experimental studies of this sizeable protein family (with 20-30 members) by permitting rapid and specific chemical potentiation. Such RGS modulators would be particularly useful to determine which RGS proteins modulate particular receptor signaling pathways.
+
+The goal of this project is to identify inhibitors of the regulator of G protein signaling 4 (RGS4), using a receptor-stimulated cell-based Ca++ assay.
+
+To validate the hit compounds that inhibit the RGS4 protein from the primary screen, a HEK293 cell line which stably expresses M3R and inducibly expresses RGS4 is employed. RGS4 function is monitored by calcium flux with a commercially available Fluo4-AM dye. Compounds that show increase in the Fluo4 fluorescence in induced RGS4 expressed cells are considered antagonist/inhibitor hits. M3 receptor and other endogenous receptor agonists will be excluded through later counter-screening against non-induced parental cells.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=492999
+
+=== Batch ID 51 - p97 ATPase Inhibition: Confirmation biochemical high-throughput screening assay for inhibitors of the p97 ATPase===
+
+Misfolded proteins accumulate in the endoplasmic reticulum (ER) in response to environmental stress (1). To reduce the burden these proteins place on the secretory pathway, eukaryotic cells have evolved a process, known as ER-associated degradation (ERAD), to recognize and eliminate these proteins (1, 2). The highly conserved p97 ATPase functions in ERAD by hydrolyzing ATP needed to export ubiquitinated substrates to the cytosol for degradation by the proteasome (2, 3). The discovery of p97 missense mutations in a genetic form of human dementia (5-7), the localization of p97 in ubiquitylated inclusions in affected neurons of amyotrophic lateral sclerosis (ALS) and Parkinson's disease (8-9), and the overproduction of p97 in multiple cancers (10-14), suggests that p97 has diverse and essential cellular roles. Thus, the identification of probes that selectively target p97 activity may provide insights into the biological roles of p97.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=1517
+
+=== Batch ID 53 - choline transport inhibition: Primary cell-based screen for identification of compounds that inhibit the Choline Transporter (CHT===
+
+In the brain, the chemical acetylcholine (ACh) exerts powerful modulatory control over arousal, motor and cognitive circuits, and has been found to be deficient in Alzheimer's Disease (AD). The current drugs available to positively impact cognitive deficits in Alzheimer's Disease (AD) and other dementias are the cholinesterase inhibitors. These prevent the breakdown of the neurotransmitter acetylcholine (ACh), and thus augment Ach function. Due to the limited utility of the cholinesterase inhibitors, alternative therapies to augment ACh deficits are critical in our aging population.
+Another vital protein, the hemicholinium-3 sensitive choline transporter (CHT) is believed to be responsible for the efficient uptake of choline by neurons to allow for ACh synthesis. An assay system for high throughput screening has been developed to identify compounds with high selectivity for CHT. It is anticipated that these compounds may lead to future cholinergic therapies in AD, and multiple other CNS diseases regulated by cholinergic signaling. These compounds may be able to modulate choline uptake and the levels of ACh produced in the neuron by impacting the kinetics of neurotransmitter synthesis. Such reagents would provide useful probes for the role of this transporter in normal and diseased states. 
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=488975
+
+=== Batch ID 54 - shorten yeast lifespan: Screen for Chemicals that Shorten Yeast Lifespan, Dose Response Permissive Growth Control.===
+
+From assays where cells grown under restrictive conditions were screened with compounds at 10 uM (AIDs 706 & 804), 759 compounds with significant growth-inhibitory effect were selected for confirmatory dose response assays under both restrictive and permissive conditions. The goal of the dose response assays was to identify compounds that selectively inhibit growth under restrictive conditions and therefore may be reducing the replicative lifespan of the cells. Here we describe the dose response assay under permissive conditions. The corresponding assay under restrictive conditions is reported in a separate bioassay (AID 849). Compounds were screened in a 10-point 2-fold dilution series ranging from 0.098 to 50 uM. The percent inhibition of growth was calculated using the optical density in control wells with medium only (0% inhibition), and wells with cells treated with amphotericin B (100% inhibition). As a further control, cells treated with nicotinamide, which has a lifespan shortening effect on S. cerevisiae and hence has a selective growth inhibitory effect on cells grown under restrictive conditions, was included on each plate. 
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=850
+
+=== Batch ID 55 - extend yeast lifespan: Screen for Chemicals that Extend Yeast Lifespan, Dose Response.===
+
+There is now solid evidence for the existence of conserved pathways that regulate cell aging and senescence. These pathways may have evolved to allow eukaryotic cells and animals to remain reproductively viable for long periods during unfavorable environmental conditions. For example, lifespan extension by caloric restriction occurs in both yeast and rodents. Key elements of broadly conserved aging mechanisms, including the role of sirtuins in lifespan, were first discovered in Saccharomyces cerevisiae. This provides a strong rationale for the use of yeast as a genetic model system for studying aging.
+
+Yeast replicative lifespan is the number of times a mother cell replicates before she senesces and dies. The replicative lifespan of a yeast strain is described by the mean or median lifespan of a cohort of mother cells, which can vary widely among laboratory strains, but is normally between 20-25 generations. The replicative lifespan "clock" for daughters is generally reset to zero, although daughters of older mothers, which replicate more slowly, have reduced lifespans. The genetic program(s) that sets the clock, and the cellular mechanisms that respond to environmental cues to extend lifespan, such as caloric restriction, are poorly understood.
+
+We have used a genetically modified strain of S. cerevisiae in a high throughput replicative lifespan assay called the DeaD assay (Jarolim et al, 2004). Under permissive conditions, in a galactose-containing medium, these cells divide exponentially because all cells reproduce (mothers and daughters). Under restrictive conditions, in a glucose-containing medium, the daughters show a great propensity to die, and the saturation point of the culture is limited by the lifespan of the mother cells rather than nutrient limitation. Nicotinamide is an inhibitor of the deacetylase Sir2p, and has been shown to reduce lifespan by both sirtuin-dependent and independent mechanisms (Bitterman et al 2002; Tsuchiya et al, 2006). Nicotinamide reduces the lifespan of the DeaD strain grown in restrictive medium without affecting growth under permissive conditions. To identify molecules that may extend replicative lifespan we devised a screen to search for compounds that reverse the lifespan shortening activity of nicotinamide. A single dose screen of the MLSMR was performed (AID 775) from which 500 active compounds were selected for a dose response assay. In addition to the confirmatory screen described here, the same compounds were also tested in dose response screens for their ability to extend lifespan in the same strain in the absence of exogenously added nicotinamide (AID 812) and their ability to act as false positives through activation of the Gal1p promoter (AID 816).
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=809
+
+=== Batch ID 57 - Rin1 RASRAB PPI Inhibiton: TRFRET-based biochemical high throughput dose response assay for inhibitors of the interaction of the Ras and Rab interactor 1 protein (Rin1) and the c-abl oncogene 1, non-receptor tyrosine kinase (Abl).===
+
+Chromosome translocations that join the BCR and ABL1 (a.k.a. c-Abl) genes give rise to BCR-ABL1 fusion proteins causative in chronic myeloid leukemia (CML), some cases of acute lymphocytic leukemia (ALL) and occasionally other myeloproliferative disorders (1). In addition, ETV6 forms fusion oncogenes with ABL1 (2) and the closely related ABL2 (a.k.a. Arg) (3) in some leukemias. ABL proteins are non-receptor tyrosine kinases normally under tight regulation, but BCR-ABL1 fusions are constitutively active. The ABL kinase inhibitor imatinib mesylate (a.k.a. STI571 or Gleevec) is an effective treatment for CML (4), demonstrating that direct oncoprotein targeting can be used to manage cancer and perhaps eventually be part of a curative therapy. Some leukemias with activated ABL oncoproteins do not respond to imatinib, however, and for CML patients who do respond there is a significant risk of developing resistance due to strong selective pressure for BCR-ABL1 kinase domain mutations that block inhibitor action (5). Resistance and relapse are even more common in BCR-ABL1 positive ALL. Some attempts have been made to circumvent resistance by reducing BCR-ABL1 expression (6, 7) or stability (8, 9) or by targeting collaborative signaling pathways (10-12). A more direct approach for improving treatment would be to maintain focus on reducing tyrosine kinase activity by targeting oncogenic ABL outside the catalytic site.
+
+RIN1 is a RAS effector protein that binds to and activates ABL tyrosine kinases (13, 14). Signaling is initiated by low affinity binding of a proline rich sequence on RIN1 to the SH3 domain of ABL. This interaction leads to phosphorylation of RIN1 on tyrosine 36, which subsequently associates with the ABL SH2 domain. The resulting stable divalent interaction (RIN1 proline-rich motif and phospho-Tyr36 bound to ABL SH3 and SH2 domains, respectively) relieves the ABL autoinhibitory fold and leads to activation of the ABL kinase through enhanced catalytic efficiency (13). Both ABL1 and ABL2 are activated by RIN1, and this requires only the ABL SH3, SH2 and kinase domains. Activation by RIN1 is independent of ABL trans-phosphorylation and is unaffected by an imatinib-resistance mutation (13). Silencing of RIN1 results in less tyrosine phosphorylation of the ABL substrate CRKL, and deletion of the mouse Rin1 gene causes reduction in basal levels of phospho-CRKL (14). These data demonstrate that RIN1 directly stimulates the tyrosine kinase activity of ABL proteins and is required for maintaining normal ABL kinase activity.
+
+http://pubchem.ncbi.nlm.nih.gov/assay/assay.cgi?aid=602181
+
+== Test Datasets ==
+
+=== Batch ID 15 - ChemDiv Antimitotic 1306 structures ===
+
+With several successful anticancer drugs on the market and numerous compounds in clinical developments, antimitotic agents represent an important category of anticancer agents. [...] There is ongoing need for the modulators of other intracellular targets that result in the same anti-mitotic effect without adverse effects of “traditional” tubulin binders. For example, kinesins, microtubule motor proteins, play critical role in the mitotic spindle function and represent potential targets for the discovery of novel cancer therapiesi. Proteins that control cellular progression through mitosis include kinases and cysteine proteases, namely Polo, Bub, Mad, Aurora, Cdk1, separase and others.
+Based on the accumulated knowledgebase as well as unique structure- and target-based models we have been designed more than 5000 small molecule compounds targeted specifically against Polo-like, Aurora and CDK kinases. As a result, the library is renewed each year, proprietary compounds comprising 50-75% of the entire set.
+
+Source: http://eu.chemdiv.com/
+
+=== Batch ID 16 - ChemDiv Kinase 6855 structures===
+Among various groups of TKs, abl-kinase and grow-factor receptor tyrosine kinases, especially FGFR, EGFR, VGFR and IGF1R kinases, are the most promising targets particularly implicated in cancer grow and progression. Thus, constitutive activated TKs stimulate multiple signaling pathways responsible for DNA repair, apoptosis, and cell proliferation. During the last few years, thorough analysis of the mechanism underlying tyrosine kinase's activity led to novel cancer therapy using TKs blockers.
+
+Here, we used SVM algorithm for selection of compounds for primary and secondary screening against TKs. The main parameters of the SVM-based classification model are similar to that used in NN-modeling (see above). Thus, as a training set, we used 1423 known TK ligands from different classes (positive training set, TK(+)), and a set of over 8592 compounds, representing over 200 various non-kinase active ligands (negative training set, TK(-)). All molecules were additionally filtered for molecular weight range (200–600)
+and atom type content (only C, N, O, H, S, P, F, Cl, Br, and I were permitted). For the entire database of TK-active and TK-inactive structures, we have calculated sixty five molecular descriptors encoding such molecular properties as lipophilicity, charge distribution, topological features, steric and surface parameters, using ChemoSoft™.
+
+Source: http://eu.chemdiv.com/
+
+=== Batch ID 17 - ChemDiv Peptidomimetic 4114 structures===
+
+Peptides, as neurotransmitters, neuromodulators, and hormones, influence a multitude of physiological processes by signal transduction mediated through receptors. In addition, during the last 20 years their role in the appearance or maintenance of various diseases could be unequivocally proven. Agents that can imitate or block the biological functions of bioactive peptides (agonists or antagonists, respectively) can be considered as aids for the investigation of peptidergic systems and also as therapeutic agents. The suitability of bioactive peptides as therapeutic agents was examined after preliminary pharmacological experiments.
+
+Nussinov and coworkers define a protein-protein interface as an area, within a distance threshold, of interacting amino acid residues between at least two protein chains.ii Precisely which residues constitute an interface varies from study to study.iii Interface areas are calculated based on crystal structures of monomeric proteins and complexed proteins. In the complexed state, a certain percentage of the total area is “buried” by the interaction. This interface area was found by Janin and coworkers to be from 670 to 4890 Å2 while Jones and Thornton3 discovered a slightly wider range, from 368 to 4761 Å2. Within these interfaces there often exist critical binding points known as hot spots. Although no predictions can be made with regard to whether or not particular sites are hot spots, polar residues do tend to be conserved at these sites. X-ray crystallography revealed that hot spots are highly structural with side chains of a acid residues from one surface fitting into the cavities and crevices on the opposite surface.vi These residues are so important in binding that when mutated to alanine cause a dramatic decrease in the binding constant, usually tenfold or higher.
+
+Initially, we [ChemDiv] have selected a set of small molecule compounds (more than 5,600 cmpds) that possess the structural elements closely mimicking the peptide-like moieties, including carboxamide fragment as well as its bioisosteric analogues and various cyclic structures that, in general, provide the conformational stability of peptidomimetics. We have also used a specific structural filter based on different privileged core fragments, all of them contained the key structural moieties that were very similar to that observed within template-peptide molecules.
+
+Source: http://eu.chemdiv.com/
+
+=== Batch ID 18 - Tocris 2812 v2.2 Dopaminergics ===
+Dopamine is the major catecholamine neurotransmitter present in the mammalian brain where it is responsible for a variety of functions, including locomotion, neuroendocrine secretion, cognition and emotion. Dopamine also plays a role in the periphery where it regulates a range of other processes, including catecholamine release, hormone secretion, and gastrointestinal motility.
+
+Source: http://www.tocris.com/pharmacologicalBrowser.php?ItemId=4993
+
+=== Batch ID 19 - Tocris 2814 v2 Opioid Ligands ===
+Opioid receptors are currently classified into three groups, κ, δ and μ receptors. Subtypes within each group have been suggested including μ1, μ2, δ1, δ2, κ1, κ2, and κ3. An opioid-like receptor with a high degree of homology to μ, δ and κ-opioid receptors has been cloned and termed the orphan opioid receptor (NOP, ORL1). This receptor has a distinct pharmacological profile from the classical opioid receptors and an endogenous ligand, nociceptin (orphanin FQ) has been identified.
+
+http://www.tocris.com/pharmacologicalBrowser.php?ItemId=5047
+
+=== Batch ID 29 - NCI Synthetic Diversity Collection III ===
+
+The NCI Diversity set is a small library, ideal for beginning a screening campaign. It consists of a collection of 2,000 synthetic small molecules selected from the full NCI screening collection to allow users to focus their cancer screening efforts on a small scale. 
+
+=== Batch ID 64 - DrugBank 3.0 6711 structures ===
+
+The DrugBank database is a unique bioinformatics and cheminformatics resource that combines detailed drug (i.e. chemical, pharmacological and pharmaceutical) data with comprehensive drug target (i.e. sequence, structure, and pathway) information. The database contains 6711 drug entries including 1447 FDA-approved small molecule drugs, 131 FDA-approved biotech (protein/peptide) drugs, 85 nutraceuticals and 5080 experimental drugs. Additionally, 4227 non-redundant protein (i.e. drug target/enzyme/transporter/carrier) sequences are linked to these drug entries. Each DrugCard entry contains more than 150 data fields with half of the information being devoted to drug/chemical data and the other half devoted to drug target or protein data. 
+
+Source: http://www.drugbank.ca/
+
+=== Batch ID 66 - ChemDiv Antiviral 7989 structures ===
+
+Source: http://eu.chemdiv.com/
+
+=== Batch ID 67 - ChemDiv 3D Mimetics 2778 structures ===
+
+Source: http://eu.chemdiv.com/
+
+=== Batch ID 68 - ChemDiv AKT 15487 structures===
+
+Akt kinase, which is also known as Protein Kinase B (PKB), is one of the key members of extended serine/threonine protein kinase family. This kinase plays a crucial role in multiple cellular processes such as glucose metabolism, cell proliferation, apoptosis, transcription and cell migration. However, it should be noted, that targeting the kinase activity has revealed itself to be a challenge due to non-selectivity of the compounds towards other kinases. To date, three main Akt isoforms (Akt1, Akt2, and Akt3) have been identified in human cells. The first member is deeply involved in cellular survival pathways by inhibiting apoptotic processes. It is also able to induce protein synthesis pathways, and is therefore a key signaling protein in the cellular pathways that lead to skeletal muscle hypertrophy, and general tissue growth. Since it can block apoptosis, and thereby promote cell survival, Akt1 has been implicated as a major factor in many types of cancer.
+
+To date, more than 700 Akt kinase inhibitors have been discovered. These include both the protein-based agents as well as a wide range of small-molecule compounds (Figure 3). At least 14 molecules are currently being evaluated in advanced clinical trials or already launched in pharmaceutical market. Using the computational approaches we have compiled Akt-focused library consisted of more than 16K small-molecule compounds targeted specifically against different Akt isoforms.
+
+Source: http://eu.chemdiv.com/
