@@ -1,0 +1,1 @@
+MolClass is a molecule bio-activity prediction portal. It has been published in Bioinformatics 
