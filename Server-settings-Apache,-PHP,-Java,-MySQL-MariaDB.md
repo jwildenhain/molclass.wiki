@@ -7,3 +7,10 @@ PhpMyAdmin requirements using PHP 7
 sudo apt-get install php-mbstring php-gettext
 
 # apache 2 required changes
+
+
+# mysql server settings
+max_heap_table_size=64M
+skip-networking=0
+skip-bind-address
+secure-file-priv = ""
