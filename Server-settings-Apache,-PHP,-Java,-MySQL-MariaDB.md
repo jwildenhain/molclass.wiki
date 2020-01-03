@@ -14,3 +14,13 @@ PhpMyAdmin requirements using PHP 7
  skip-networking=0
  skip-bind-address
  secure-file-priv = ""
+
+# Java
+
+CLASSPATH=$CLASSPATH:MolClass.jar:./lib/*
+  JAVA_HOME=/usr/local/java/jdk1.7.0_40
+  PATH=$PATH:$HOME/bin:$JAVA_HOME/bin
+  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/java/jdk1.7.0_40/jre/lib/amd64/server/
+  export JAVA_HOME
+  export PATH
+  export CLASSPATH
