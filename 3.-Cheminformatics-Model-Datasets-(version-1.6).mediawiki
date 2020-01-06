@@ -86,3 +86,6 @@ Many small molecules, including bioactive molecules and approved drugs, spontane
 provice a probability to what likelihood aggregation can be expected for a molecule.
 
 http://www.ncbi.nlm.nih.gov/pubmed/22625864
+
+=== Batch ID 43 - Microsome clearance ===
+Measurement of in vitro intrinsic clearance using microsomes. The liver is the most important site of drug metabolism in the body. Approximately 60 % of marketed compounds are cleared by hepatic CYP-mediated metabolism. Liver microsomes are subcellular fractions which contain membrane bound drug metabolising enzymes. Microsomes can be used to determine the in vitro intrinsic clearance of a compound. The use of species-specific microsomes can be used to enable an understanding of interspecies differences in drug metabolism. Literature for further details: https://www.ncbi.nlm.nih.gov/pubmed/22840492
