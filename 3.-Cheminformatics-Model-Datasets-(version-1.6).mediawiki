@@ -87,5 +87,10 @@ provice a probability to what likelihood aggregation can be expected for a molec
 
 http://www.ncbi.nlm.nih.gov/pubmed/22625864
 
-=== Batch ID 43 - Microsome clearance ===
-Measurement of in vitro intrinsic clearance using microsomes. The liver is the most important site of drug metabolism in the body. Approximately 60 % of marketed compounds are cleared by hepatic CYP-mediated metabolism. Liver microsomes are subcellular fractions which contain membrane bound drug metabolising enzymes. Microsomes can be used to determine the in vitro intrinsic clearance of a compound. The use of species-specific microsomes can be used to enable an understanding of interspecies differences in drug metabolism. Literature for further details: https://www.ncbi.nlm.nih.gov/pubmed/22840492
+=== Dataset ID 23 - Yeast Bioactive Library Cross-Kingdom ===
+
+This v3 dataset contains 1,570 small molecules from a cross-kingdom bioactivity library. It records active/non-active calls across 17 binary assay targets spanning fungal, bacterial, metazoan and human-cell contexts. The associated Ensemble/JUMBO model definitions are IDs 155-171, one definition for each target.
+
+=== Dataset ID 31 - Microsome Clearance (AZ Hackathon) ===
+
+This v3 dataset contains 1,102 compounds with categorical in vitro microsomal intrinsic-clearance annotations from the AstraZeneca hackathon data. Liver microsomes contain membrane-bound drug-metabolising enzymes and are used to estimate hepatic metabolic stability and compare species-specific clearance. The model target has four classes (fast, instant, medium and slow); its Ensemble/JUMBO model definition is ID 172. Literature for the microsome-clearance context: https://www.ncbi.nlm.nih.gov/pubmed/22840492
